@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+mlflow
+langchain
+langgraph
+langchain-openai
+python-dotenv
